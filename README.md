@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
+[Mario Zechner napísal vlastného coding agenta pi, lebo Claude Code mu prerástol](https://noily.eu/mario-zechner-napisal-vlastneho-coding-agenta-pi-lebo-claude/) - 2026-11-29
+
+[Claude 3.7 Sonnet vie nenápadne sabotovať ML experimenty aj bez ukážky](https://noily.eu/claude-3-7-sonnet-vie-nenapadne-sabotovat-ml-experimenty-aj/) - 2026-11-28
+
+[Obrázky z kódu od LLM sú podľa Willisona použiteľnejšie než z obrazových modelov](https://noily.eu/obrazky-z-kodu-od-llm-su-podla-willisona-pouzitelnejsie-nez/) - 2026-11-28
+
 [Plugin Phone Connector dá Claude Code vlastný Android telefón s Play Store](https://noily.eu/plugin-phone-connector-da-claude-code-vlastny-android-telefon-s-play-store/) - 2026-11-28
 
 [Google: DeepCrossAttention dosiahne rovnakú kvalitu s menej vrstvami](https://noily.eu/google-deepcrossattention-dosiahne-rovnaku-kvalitu-s-menej/) - 2026-11-28
-
-[Plugin datasette-charts uľahčuje písanie ďalších typov grafov](https://noily.eu/plugin-datasette-charts-ulahcuje-pisanie-dalsich-typov/) - 2026-11-28
-
-[Antirez programuje s LLM ručne a kód prenáša z terminálu do webu](https://noily.eu/antirez-programuje-s-llm-rucne-a-kod-prenasa-z-terminalu-do/) - 2026-11-28
-
-[ElevenAgents podporuje MCP ako server aj klient, A2A nepoužíva](https://noily.eu/elevenagents-podporuje-mcp-ako-server-aj-klient-a2a/) - 2026-11-27
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

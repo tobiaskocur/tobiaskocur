@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[Google dá vypnúť použitie aktivity vo Vyhľadávaní na trénovanie AI](https://noily.eu/google-da-vypnut-pouzitie-aktivity-vo-vyhladavani-na/) - 2026-11-30
+[CellGemma: otvorený model od Google DeepMind predpovedá reakcie buniek na lieky](https://noily.eu/cellgemma-otvoreny-model-od-google-deepmind-predpoveda/) - 2026-12-01
 
-[Mistral vydal open-weight model Clipstral na vyhľadávanie v obrázkoch a videu](https://noily.eu/mistral-vydal-open-weight-model-clipstral-na-vyhladavanie-v/) - 2026-11-30
+[Antigravity dostal Dataset Curator a Citation Checker pre prácu s vedeckou literatúrou](https://noily.eu/antigravity-dostal-dataset-curator-a-citation-checker-pre/) - 2026-12-01
 
-[Mario Zechner napísal vlastného coding agenta pi, lebo Claude Code mu prerástol](https://noily.eu/mario-zechner-napisal-vlastneho-coding-agenta-pi-lebo-claude/) - 2026-11-29
+[Notion pridáva vlastný Notetaker: prepis hovorov, súhrn a úlohy priamo v Notione](https://noily.eu/notion-pridava-vlastny-notetaker-prepis-hovorov-suhrn-a/) - 2026-12-01
 
-[Claude 3.7 Sonnet vie nenápadne sabotovať ML experimenty aj bez ukážky](https://noily.eu/claude-3-7-sonnet-vie-nenapadne-sabotovat-ml-experimenty-aj/) - 2026-11-28
+[Amazon vydal Ergo, svoj prvý model s otvorenými váhami, určený na agentov a kód](https://noily.eu/amazon-vydal-ergo-svoj-prvy-model-s-otvorenymi-vahami-urceny/) - 2026-12-01
 
-[Obrázky z kódu od LLM sú podľa Willisona použiteľnejšie než z obrazových modelov](https://noily.eu/obrazky-z-kodu-od-llm-su-podla-willisona-pouzitelnejsie-nez/) - 2026-11-28
+[Dataland v Los Angeles otvára výstavu Plus Ultra so 4 umelcami z rezidencie](https://noily.eu/dataland-v-los-angeles-otvara-vystavu-plus-ultra-so-4/) - 2026-12-01
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

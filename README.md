@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[CellGemma: otvorený model od Google DeepMind predpovedá reakcie buniek na lieky](https://noily.eu/cellgemma-otvoreny-model-od-google-deepmind-predpoveda/) - 2026-12-01
+[Agent môže dobehnúť bez chyby a aj tak rozhodnúť zle](https://noily.eu/agent-moze-dobehnut-bez-chyby-a-aj-tak-rozhodnut-zle/) - 2026-12-02
 
-[Antigravity dostal Dataset Curator a Citation Checker pre prácu s vedeckou literatúrou](https://noily.eu/antigravity-dostal-dataset-curator-a-citation-checker-pre/) - 2026-12-01
+[Fish Audio S3 Pro a Transcribe 2 Pro sú na Vercel AI Gateway zadarmo](https://noily.eu/fish-audio-s3-pro-a-transcribe-2-pro-su-na-vercel-ai-gateway/) - 2026-12-02
 
-[Notion pridáva vlastný Notetaker: prepis hovorov, súhrn a úlohy priamo v Notione](https://noily.eu/notion-pridava-vlastny-notetaker-prepis-hovorov-suhrn-a/) - 2026-12-01
+[OpenAI rozširuje dots v ChatGPT na Plus a do EHP, Británie a Švajčiarska](https://noily.eu/openai-rozsiruje-dots-v-chatgpt-na-plus-a-do-ehp-britanie-a/) - 2026-12-02
 
-[Amazon vydal Ergo, svoj prvý model s otvorenými váhami, určený na agentov a kód](https://noily.eu/amazon-vydal-ergo-svoj-prvy-model-s-otvorenymi-vahami-urceny/) - 2026-12-01
+[Mistral predstavil watermark Keyrings a detektor TextOrca pre text z LLM](https://noily.eu/mistral-predstavil-watermark-keyrings-a-detektor-textorca/) - 2026-12-02
 
-[Dataland v Los Angeles otvára výstavu Plus Ultra so 4 umelcami z rezidencie](https://noily.eu/dataland-v-los-angeles-otvara-vystavu-plus-ultra-so-4/) - 2026-12-01
+[Gemini 4 Live skracuje prvú odozvu na 0,39 s, Translate na menej ako 2 s](https://noily.eu/gemini-4-live-skracuje-prvu-odozvu-na-0-39-s-translate-na/) - 2026-12-02
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

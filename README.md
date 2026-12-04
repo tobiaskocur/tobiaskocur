@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[Agent môže dobehnúť bez chyby a aj tak rozhodnúť zle](https://noily.eu/agent-moze-dobehnut-bez-chyby-a-aj-tak-rozhodnut-zle/) - 2026-12-02
+[pixelcore: Agent Skill pre pixel art s vlastným WebGL2 enginom svetla](https://noily.eu/pixelcore-agent-skill-pre-pixel-art-s-vlastnym-webgl2-enginom-svetla/) - 2026-12-04
 
-[Fish Audio S3 Pro a Transcribe 2 Pro sú na Vercel AI Gateway zadarmo](https://noily.eu/fish-audio-s3-pro-a-transcribe-2-pro-su-na-vercel-ai-gateway/) - 2026-12-02
+[Linear pridáva Documents, testovanie automatizácií nnanečisto a MCP podľa tímov](https://noily.eu/linear-pridava-documents-testovanie-automatizacii-nnanecisto/) - 2026-12-03
 
-[OpenAI rozširuje dots v ChatGPT na Plus a do EHP, Británie a Švajčiarska](https://noily.eu/openai-rozsiruje-dots-v-chatgpt-na-plus-a-do-ehp-britanie-a/) - 2026-12-02
+[Infraštruktúrne zmeny v n8n: od požiadavky po schválenie a výsledok](https://noily.eu/infrastrukturne-zmeny-v-n8n-od-poziadavky-po-schvalenie-a/) - 2026-12-03
 
-[Mistral predstavil watermark Keyrings a detektor TextOrca pre text z LLM](https://noily.eu/mistral-predstavil-watermark-keyrings-a-detektor-textorca/) - 2026-12-02
+[Mistral Crash Dynamics predpovedá deformáciu vozidla pri čelnom náraze v sekundách](https://noily.eu/mistral-crash-dynamics-predpoveda-deformaciu-vozidla-pri/) - 2026-12-03
 
-[Gemini 4 Live skracuje prvú odozvu na 0,39 s, Translate na menej ako 2 s](https://noily.eu/gemini-4-live-skracuje-prvu-odozvu-na-0-39-s-translate-na/) - 2026-12-02
+[Gemini API umožní meniť systémové pokyny a nástroje uprostred konverzácie](https://noily.eu/gemini-api-umozni-menit-systemove-pokyny-a-nastroje/) - 2026-12-03
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

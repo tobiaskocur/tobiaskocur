@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[pixelcore: Agent Skill pre pixel art s vlastným WebGL2 enginom svetla](https://noily.eu/pixelcore-agent-skill-pre-pixel-art-s-vlastnym-webgl2-enginom-svetla/) - 2026-12-04
+[OpenAI uvádza dots: stále bežiacich agentov s vlastným cloudovým počítačom](https://noily.eu/openai-uvadza-dots-stale-beziacich-agentov-s-vlastnym/) - 2026-12-05
 
-[Linear pridáva Documents, testovanie automatizácií nnanečisto a MCP podľa tímov](https://noily.eu/linear-pridava-documents-testovanie-automatizacii-nnanecisto/) - 2026-12-03
+[GitHub repozitár ponúka bezplatné API k 13 modelom pod menom MIT](https://noily.eu/github-repozitar-ponuka-bezplatne-api-k-13-modelom-pod-menom-mit/) - 2026-12-05
 
-[Infraštruktúrne zmeny v n8n: od požiadavky po schválenie a výsledok](https://noily.eu/infrastrukturne-zmeny-v-n8n-od-poziadavky-po-schvalenie-a/) - 2026-12-03
+[Anthropic zverejnil krivku pretraining loss a kritizuje loss ako limit pre labky](https://noily.eu/anthropic-zverejnil-krivku-pretraining-loss-a-kritizuje-loss/) - 2026-12-05
 
-[Mistral Crash Dynamics predpovedá deformáciu vozidla pri čelnom náraze v sekundách](https://noily.eu/mistral-crash-dynamics-predpoveda-deformaciu-vozidla-pri/) - 2026-12-03
+[Replit prepol všetky publikované aplikácie na post-kvantové šifrovanie](https://noily.eu/replit-prepol-vsetky-publikovane-aplikacie-na-post-kvantove/) - 2026-12-05
 
-[Gemini API umožní meniť systémové pokyny a nástroje uprostred konverzácie](https://noily.eu/gemini-api-umozni-menit-systemove-pokyny-a-nastroje/) - 2026-12-03
+[Sierra postavila prístupové role v Pinecone s Codexom za 2 dni namiesto štvrťroka](https://noily.eu/sierra-postavila-pristupove-role-v-pinecone-s-codexom-za-2/) - 2026-12-04
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

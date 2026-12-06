@@ -1,6 +1,15 @@
 <img src="assets/typing.svg" alt="Moving faster than the industry. Catch up if you can." width="600">
 
-CRO specialist, doing delivery at [UNIT618](https://unit618.com). On the side I work on [Noily](https://noily.eu), trying to help people in Slovakia understand AI better, and on automations that make AI more useful. I write at [tobiaskocur.com](https://tobiaskocur.com/blog/).
+I build small tools for AI agents and write about the psychology of a click: why people say yes at a checkout, and why they say yes to a phishing email.
+
+By day I find where online shops lose buyers at [UNIT618](https://unit618.com). I founded [OPSEC Lab](https://opseclab.eu), which finds where companies lose people to phishing. On the side I run [Noily](https://noily.eu), a Slovak AI news site.
+
+### Building
+
+- [pokey](https://github.com/tobiaskocur/pokey): defensive file-monitoring agent for macOS
+- [capsule](https://github.com/tobiaskocur/capsule): lightweight Linux process sandbox in Rust
+- [aegis](https://github.com/tobiaskocur/aegis): Windows kernel driver that protects processes
+- [pi-learning](https://github.com/tobiaskocur/pi-learning): prediction-first AI tutor profile for Pi and BB
 
 <table><tr><td valign="top" width="40%">
 
@@ -35,7 +44,7 @@ More on [noily.eu](https://noily.eu)
 [The checkout trick that also gets your team phished](https://tobiaskocur.com/blog/same-lever/) - 2026-10-07
 <!-- blog ends -->
 
-More on [tobiaskocur.com](https://tobiaskocur.com/blog/)
+More on [tobiaskocur.com](https://tobiaskocur.com/)
 </td></tr></table>
 
 [LinkedIn](https://www.linkedin.com/in/tobias-kocúr-3b18b63b5)

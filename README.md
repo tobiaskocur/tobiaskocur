@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[OpenAI uvádza dots: stále bežiacich agentov s vlastným cloudovým počítačom](https://noily.eu/openai-uvadza-dots-stale-beziacich-agentov-s-vlastnym/) - 2026-12-05
+[Datasette Apps: HTML a JavaScript aplikácie bežia v sandboxe priamo v Datasette](https://noily.eu/datasette-apps-html-a-javascript-aplikacie-bezia-v-sandboxe/) - 2026-12-07
 
-[GitHub repozitár ponúka bezplatné API k 13 modelom pod menom MIT](https://noily.eu/github-repozitar-ponuka-bezplatne-api-k-13-modelom-pod-menom-mit/) - 2026-12-05
+[Gist od Taylora Finleyho nechá agenta auditovať typické znaky UI od LLM](https://noily.eu/gist-od-taylora-finleyho-necha-agenta-auditovat-typicke/) - 2026-12-07
 
-[Anthropic zverejnil krivku pretraining loss a kritizuje loss ako limit pre labky](https://noily.eu/anthropic-zverejnil-krivku-pretraining-loss-a-kritizuje-loss/) - 2026-12-05
+[ElevenLabs Flows má video editor Studio priamo na plátne a Voice Design](https://noily.eu/elevenlabs-flows-ma-video-editor-studio-priamo-na-platne-a/) - 2026-12-07
 
-[Replit prepol všetky publikované aplikácie na post-kvantové šifrovanie](https://noily.eu/replit-prepol-vsetky-publikovane-aplikacie-na-post-kvantove/) - 2026-12-05
+[Cursor: Cloud Agents v Slacku a Teams beží pod tímovými účtami a smie ho riadiť tím](https://noily.eu/cursor-cloud-agents-v-slacku-a-teams-bezi-pod-timovymi/) - 2026-12-07
 
-[Sierra postavila prístupové role v Pinecone s Codexom za 2 dni namiesto štvrťroka](https://noily.eu/sierra-postavila-pristupove-role-v-pinecone-s-codexom-za-2/) - 2026-12-04
+[ElevenLabs pridal Audio Effects: filter, hluk, priestor a vzdialenosť hlasu](https://noily.eu/elevenlabs-pridal-audio-effects-filter-hluk-priestor-a/) - 2026-12-07
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

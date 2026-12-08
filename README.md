@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[Datasette Apps: HTML a JavaScript aplikácie bežia v sandboxe priamo v Datasette](https://noily.eu/datasette-apps-html-a-javascript-aplikacie-bezia-v-sandboxe/) - 2026-12-07
+[n8n Assistant vytvorí workflow z popisu, otestuje ho a ponechá ho čitateľným](https://noily.eu/n8n-assistant-vytvori-workflow-z-popisu-otestuje-ho-a/) - 2026-12-08
 
-[Gist od Taylora Finleyho nechá agenta auditovať typické znaky UI od LLM](https://noily.eu/gist-od-taylora-finleyho-necha-agenta-auditovat-typicke/) - 2026-12-07
+[Lovable má Partner Program s viac ako 2 300 partnermi pre zákazky na mieru](https://noily.eu/lovable-ma-partner-program-s-viac-ako-2-300-partnermi-pre/) - 2026-12-08
 
-[ElevenLabs Flows má video editor Studio priamo na plátne a Voice Design](https://noily.eu/elevenlabs-flows-ma-video-editor-studio-priamo-na-platne-a/) - 2026-12-07
+[LLM 0.32 vie zobraziť reasoning tokeny a spustiť prompt na OpenAI endpointe](https://noily.eu/llm-0-32-vie-zobrazit-reasoning-tokeny-a-spustit-prompt-na/) - 2026-12-08
 
-[Cursor: Cloud Agents v Slacku a Teams beží pod tímovými účtami a smie ho riadiť tím](https://noily.eu/cursor-cloud-agents-v-slacku-a-teams-bezi-pod-timovymi/) - 2026-12-07
+[ElevenAgents volá obchodníkom: Razorpay uskutočnil 35 000\+ hovorov v hinglish](https://noily.eu/elevenagents-vola-obchodnikom-razorpay-uskutocnil-35-000/) - 2026-12-08
 
-[ElevenLabs pridal Audio Effects: filter, hluk, priestor a vzdialenosť hlasu](https://noily.eu/elevenlabs-pridal-audio-effects-filter-hluk-priestor-a/) - 2026-12-07
+[Cohere vydalo open-weight modely na prepis reči pod licenciou Apache 2.0](https://noily.eu/cohere-vydalo-open-weight-modely-na-prepis-reci-pod/) - 2026-12-08
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

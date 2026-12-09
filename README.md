@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[n8n Assistant vytvorí workflow z popisu, otestuje ho a ponechá ho čitateľným](https://noily.eu/n8n-assistant-vytvori-workflow-z-popisu-otestuje-ho-a/) - 2026-12-08
+[n8n: workflow pre fyzický svet, senzor cez MQTT až po výstup](https://noily.eu/n8n-workflow-pre-fyzicky-svet-senzor-cez-mqtt-az-po-vystup/) - 2026-12-09
 
-[Lovable má Partner Program s viac ako 2 300 partnermi pre zákazky na mieru](https://noily.eu/lovable-ma-partner-program-s-viac-ako-2-300-partnermi-pre/) - 2026-12-08
+[Google zverejnil Anneal, formálny overovač unsafe Rustu v Lean 4](https://noily.eu/google-zverejnil-anneal-formalny-overovac-unsafe-rustu-v/) - 2026-12-09
 
-[LLM 0.32 vie zobraziť reasoning tokeny a spustiť prompt na OpenAI endpointe](https://noily.eu/llm-0-32-vie-zobrazit-reasoning-tokeny-a-spustit-prompt-na/) - 2026-12-08
+[Gemini Notebook vie z poznámok vytvoriť komiks cez model Nano Banana 3](https://noily.eu/gemini-notebook-vie-z-poznamok-vytvorit-komiks-cez-model/) - 2026-12-09
 
-[ElevenAgents volá obchodníkom: Razorpay uskutočnil 35 000\+ hovorov v hinglish](https://noily.eu/elevenagents-vola-obchodnikom-razorpay-uskutocnil-35-000/) - 2026-12-08
+[Google nasadzuje Nano Banana 3 do Search: tvorba a úprava obrázkov](https://noily.eu/google-nasadzuje-nano-banana-3-do-search-tvorba-a-uprava/) - 2026-12-09
 
-[Cohere vydalo open-weight modely na prepis reči pod licenciou Apache 2.0](https://noily.eu/cohere-vydalo-open-weight-modely-na-prepis-reci-pod/) - 2026-12-08
+[YC zverejnil termíny prihlášok a Demo Day na rok 2027](https://noily.eu/yc-zverejnil-terminy-prihlasok-a-demo-day-na-rok-2027/) - 2026-12-09
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[n8n: workflow pre fyzický svet, senzor cez MQTT až po výstup](https://noily.eu/n8n-workflow-pre-fyzicky-svet-senzor-cez-mqtt-az-po-vystup/) - 2026-12-09
+[AlphaFold Kinome zúži zoznam kináz na testovanie z 33 na 12 kandidátov](https://noily.eu/alphafold-kinome-zuzi-zoznam-kinaz-na-testovanie-z-33-na-12/) - 2026-12-10
 
-[Google zverejnil Anneal, formálny overovač unsafe Rustu v Lean 4](https://noily.eu/google-zverejnil-anneal-formalny-overovac-unsafe-rustu-v/) - 2026-12-09
+[Qwen-SVG zapisuje obraz, text aj zvuk do jedného SVG súboru](https://noily.eu/qwen-svg-zapisuje-obraz-text-aj-zvuk-do-jedneho-svg-suboru/) - 2026-12-10
 
-[Gemini Notebook vie z poznámok vytvoriť komiks cez model Nano Banana 3](https://noily.eu/gemini-notebook-vie-z-poznamok-vytvorit-komiks-cez-model/) - 2026-12-09
+[Google uvádza Gemini Transcribe Live 1 a Gemini Transcribe 1 cez Gemini API](https://noily.eu/google-uvadza-gemini-transcribe-live-1-a-gemini-transcribe-1/) - 2026-12-10
 
-[Google nasadzuje Nano Banana 3 do Search: tvorba a úprava obrázkov](https://noily.eu/google-nasadzuje-nano-banana-3-do-search-tvorba-a-uprava/) - 2026-12-09
+[Cars24 presunulo do ElevenAgents 15 miliónov minút hovorov mesačne](https://noily.eu/cars24-presunulo-do-elevenagents-15-milionov-minut-hovorov/) - 2026-12-10
 
-[YC zverejnil termíny prihlášok a Demo Day na rok 2027](https://noily.eu/yc-zverejnil-terminy-prihlasok-a-demo-day-na-rok-2027/) - 2026-12-09
+[Meta zverejnila Universal Brain Model pre EEG, MEG, iEEG, fMRI a fNIRS](https://noily.eu/meta-zverejnila-universal-brain-model-pre-eeg-meg-ieeg-fmri/) - 2026-12-10
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

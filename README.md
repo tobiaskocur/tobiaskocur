@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[AlphaFold Kinome zúži zoznam kináz na testovanie z 33 na 12 kandidátov](https://noily.eu/alphafold-kinome-zuzi-zoznam-kinaz-na-testovanie-z-33-na-12/) - 2026-12-10
+[ElevenAgents hodnotí hovory AI agentov cez LLM sudcu, až 30 kritérií na agenta](https://noily.eu/elevenagents-hodnoti-hovory-ai-agentov-cez-llm-sudcu-az-30/) - 2026-12-11
 
-[Qwen-SVG zapisuje obraz, text aj zvuk do jedného SVG súboru](https://noily.eu/qwen-svg-zapisuje-obraz-text-aj-zvuk-do-jedneho-svg-suboru/) - 2026-12-10
+[Cloudflare zverejnil Infire, svoj inferenčný engine v Rustu, ako referenčnú implementáciu](https://noily.eu/cloudflare-zverejnil-infire-svoj-inferencny-engine-v-rustu/) - 2026-12-11
 
-[Google uvádza Gemini Transcribe Live 1 a Gemini Transcribe 1 cez Gemini API](https://noily.eu/google-uvadza-gemini-transcribe-live-1-a-gemini-transcribe-1/) - 2026-12-10
+[GPT-6.3 Astra rozumie video a zvuk priamo, API ceny ostávajú rovnaké](https://noily.eu/gpt-6-3-astra-rozumie-video-a-zvuk-priamo-api-ceny-ostavaju/) - 2026-12-11
 
-[Cars24 presunulo do ElevenAgents 15 miliónov minút hovorov mesačne](https://noily.eu/cars24-presunulo-do-elevenagents-15-milionov-minut-hovorov/) - 2026-12-10
+[Knižnica orjson má nezáplatané kritické zraniteľnosti, správca neodpovedá](https://noily.eu/kniznica-orjson-ma-nezaplatane-kriticke-zranitelnosti/) - 2026-12-11
 
-[Meta zverejnila Universal Brain Model pre EEG, MEG, iEEG, fMRI a fNIRS](https://noily.eu/meta-zverejnila-universal-brain-model-pre-eeg-meg-ieeg-fmri/) - 2026-12-10
+[Claude Duet je dostupný predplatiteľom Pro, Max, Ultra a Team, nie však v EEA](https://noily.eu/claude-duet-je-dostupny-predplatitelom-pro-max-ultra-a-team/) - 2026-12-11
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

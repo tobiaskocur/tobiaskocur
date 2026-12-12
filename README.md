@@ -14,15 +14,15 @@ More [repositories](https://github.com/tobiaskocur?tab=repositories)
 
 ### On Noily
 <!-- noily starts -->
-[ElevenAgents hodnotí hovory AI agentov cez LLM sudcu, až 30 kritérií na agenta](https://noily.eu/elevenagents-hodnoti-hovory-ai-agentov-cez-llm-sudcu-az-30/) - 2026-12-11
+[ElevenLabs pridalo oficiálne SDK pre Rust, Go, Java, C\#, Ruby a PHP](https://noily.eu/elevenlabs-pridalo-oficialne-sdk-pre-rust-go-java-c-ruby-a/) - 2026-12-12
 
-[Cloudflare zverejnil Infire, svoj inferenčný engine v Rustu, ako referenčnú implementáciu](https://noily.eu/cloudflare-zverejnil-infire-svoj-inferencny-engine-v-rustu/) - 2026-12-11
+[Google zhrnul 10 rokov recenzovaného výskumu AI v zdravotníctve](https://noily.eu/google-zhrnul-10-rokov-recenzovaneho-vyskumu-ai-v/) - 2026-12-12
 
-[GPT-6.3 Astra rozumie video a zvuk priamo, API ceny ostávajú rovnaké](https://noily.eu/gpt-6-3-astra-rozumie-video-a-zvuk-priamo-api-ceny-ostavaju/) - 2026-12-11
+[Lovable zverejnil LovaBench: vlastný test modelov, ktorý skúša hotové appky](https://noily.eu/lovable-zverejnil-lovabench-vlastny-test-modelov-ktory-skusa/) - 2026-12-12
 
-[Knižnica orjson má nezáplatané kritické zraniteľnosti, správca neodpovedá](https://noily.eu/kniznica-orjson-ma-nezaplatane-kriticke-zranitelnosti/) - 2026-12-11
+[ElevenLabs vydal Impact Album s hlasmi obnovenými cez Eleven v4](https://noily.eu/elevenlabs-vydal-impact-album-s-hlasmi-obnovenymi-cez-eleven/) - 2026-12-12
 
-[Claude Duet je dostupný predplatiteľom Pro, Max, Ultra a Team, nie však v EEA](https://noily.eu/claude-duet-je-dostupny-predplatitelom-pro-max-ultra-a-team/) - 2026-12-11
+[SynthID Detector kontroluje aj C2PA Content Credentials, Verify AI API je dostupné](https://noily.eu/synthid-detector-kontroluje-aj-c2pa-content-credentials/) - 2026-12-12
 <!-- noily ends -->
 
 More on [noily.eu](https://noily.eu)

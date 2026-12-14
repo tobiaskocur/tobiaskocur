@@ -1,15 +1,5 @@
 <img src="assets/typing.svg" alt="Moving faster than the industry. Catch up if you can." width="600">
 
-I build small tools for AI agents and write about the psychology of a click: why people say yes at a checkout, and why they say yes to a phishing email.
-
-By day I find where online shops lose buyers at [UNIT618](https://unit618.com). I founded [OPSEC Lab](https://opseclab.eu), which finds where companies lose people to phishing. On the side I run [Noily](https://noily.eu), a Slovak AI news site.
-
-### Building
-
-- [pokey](https://github.com/tobiaskocur/pokey): defensive file-monitoring agent for macOS
-- [capsule](https://github.com/tobiaskocur/capsule): lightweight Linux process sandbox in Rust
-- [aegis](https://github.com/tobiaskocur/aegis): Windows kernel driver that protects processes
-- [pi-learning](https://github.com/tobiaskocur/pi-learning): prediction-first AI tutor profile for Pi and BB
 
 <table><tr><td valign="top" width="40%">
 
